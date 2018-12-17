@@ -17,3 +17,8 @@ Après avoir fait cella vous pouvez éditer le document, vous devez modifier la 
 > uset g_save_format "0" par uset g_save_format "2"
 
 ![screenshot_2](https://user-images.githubusercontent.com/45904163/50122681-fceb3d80-025d-11e9-9dd0-1d101566c400.png)
+
+### Installations des fichiers
+
+Après avoir téléchargé le [package zip](https://github.com/TonySerum/TEDIT_8.0_FR_Version/archive/master.zip), ouvrez le document 
+![screenshot_3](https://user-images.githubusercontent.com/45904163/50123092-af6fd000-025f-11e9-98fa-ecb99e05b5a5.png)
