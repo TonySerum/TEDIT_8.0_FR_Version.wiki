@@ -20,5 +20,6 @@ Après avoir fait cella vous pouvez éditer le document, vous devez modifier la 
 
 ### Installations des fichiers
 
-Après avoir téléchargé le [package zip](https://github.com/TonySerum/TEDIT_8.0_FR_Version/archive/master.zip), ouvrez le document 
+Après avoir téléchargé le [package zip](https://github.com/TonySerum/TEDIT_8.0_FR_Version/archive/master.zip), ouvrez le document
 ![screenshot_3](https://user-images.githubusercontent.com/45904163/50123092-af6fd000-025f-11e9-98fa-ecb99e05b5a5.png)
+Puis laisser de cotez les dossiers
