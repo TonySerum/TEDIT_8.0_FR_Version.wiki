@@ -2,17 +2,17 @@
 
 ## Les Pré-Requis
 
-Je conseille fortement de télécharger un logiciel d'edition de texte, s'appellant [Notepad++](https://notepad-plus-plus.org/download/)
+Je conseille fortement de télécharger un logiciel d'edition de texte, s'appellant [Notepad++](https://notepad-plus-plus.org/download/), vous pouvez cependant utiliser le bloc-notes.
 
 ### Modifications de fichiers
 
-Pour ne pas avoir une erreur au lancement de TEDIT, il vous procéder à la modifications d'un ou plusieurs fichiers, pour cella rendez-vous dans l'explorateur de fichier Windows et allez dans vos "Documents/Euro Truck Simulator 2" puis clique-droit sur le fichier "config.cfg" et selectionner l'option "Edit with Notepad++"
+Pour ne pas avoir une erreur au lancement de TEDIT, il vous procéder à la modifications d'un ou plusieurs fichiers, pour cella rendez-vous dans l'explorateur de fichier Windows et allez dans vos "Documents\Euro Truck Simulator 2" puis clique-droit sur le fichier "config.cfg" et selectionner l'option "Edit with Notepad++"
 
 ![screenshot_1](https://user-images.githubusercontent.com/45904163/50122679-fb217a00-025d-11e9-9171-92090564a043.png)
 
 Après avoir fait cella vous pouvez éditer le document, vous devez modifier la valeur suivante : 
 
-/!\ Assurez-vous d'avoir fermer votre jeu, cella pourrais remettre sa valeur d'origne /!\
+⚠️ Assurez-vous d'avoir fermer votre jeu, cella pourrais remettre sa valeur d'origne ⚠️
 
 > uset g_save_format "0" par uset g_save_format "2"
 
