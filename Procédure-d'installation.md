@@ -22,4 +22,16 @@ Après avoir fait cella vous pouvez éditer le document, vous devez modifier la 
 
 Après avoir téléchargé le [package zip](https://github.com/TonySerum/TEDIT_8.0_FR_Version/archive/master.zip), ouvrez le document
 ![screenshot_3](https://user-images.githubusercontent.com/45904163/50123092-af6fd000-025f-11e9-98fa-ecb99e05b5a5.png)
-Puis laisser de cotez les dossiers
+Sélectionnez puis glissez-déposer les fichiers sur votre bureau ou à l'endroit souhaitez !
+![screenshot_4](https://user-images.githubusercontent.com/45904163/50123388-b3502200-0260-11e9-8cb9-a12fb1cc95f4.png)
+
+Enfin, il vous faut trouvez votre profile et sauvegarde que vous voulez modifier. Rendez-vous dans l'explorateur de fichiers dans "\Documents\Euro Truck Simulator 2\profiles"
+
+![screenshot_5](https://user-images.githubusercontent.com/45904163/50123651-e2b35e80-0261-11e9-88aa-605d00c38854.png)
+> Pour savoir, quelle profile ou sauvegarde utiliser, sélectionner l'heure de modification du fichiers ou dossier la plus récente !
+Sélectionner votre profil de jeux ainsi que votre sauvegarde
+
+Retourner dans votre dossier que je vous ai fait mettre de coter puis glissez-déposer le contenu dans votre sauvegarde
+![screenshot_6](https://user-images.githubusercontent.com/45904163/50123996-f90dea00-0262-11e9-8def-c79ad203e168.png)
+
+
