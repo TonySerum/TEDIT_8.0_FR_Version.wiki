@@ -12,3 +12,5 @@ Normalement, après avoir sauvegarder votre partie, vous pouvez avoir l'applicat
 * La Partie Bleu : Vous permet de savoir quelle remorque est attachée derriere votre camion
 * La Partie Vert Turquoise : Vous permet de modifier des parties de votre remorque sélectionnée dans la partie rouge
 * La Partie Violette : L'Option "Reload" vous permet de recharger votre sauvegarde et le "Save game.sii" vous permet de l'écraser.
+
+> Je vous invite à regarder ma video youtube
