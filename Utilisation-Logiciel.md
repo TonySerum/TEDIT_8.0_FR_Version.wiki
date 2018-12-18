@@ -7,3 +7,8 @@ Après avoir réaliser les étapes de la Procédure d'installation, vous devez o
 Normalement, après avoir sauvegarder votre partie, vous pouvez avoir l'application TEDIT, je vais vous expliquer comment fonctionne t-il !
 
 ![screenshot_2](https://user-images.githubusercontent.com/45904163/50155023-47ef6a00-02cb-11e9-9338-f5b0d86a927a.png)
+
+* La Partie Rouge : Vous permet de modifier toutes vos remorques possédées dans la "gestion de remorque"
+* La Partie Bleu : Vous permet de savoir quelle remorque est attachée derriere votre camion
+* La Partie Vert Turquoise : Vous permet de modifier des parties de votre remorque sélectionnée dans la partie rouge
+* La Partie Violette : L'Option "Reload" vous permet de recharger votre sauvegarde et le "Save game.sii" vous permet de l'écraser.
