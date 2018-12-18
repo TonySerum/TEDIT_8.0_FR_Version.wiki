@@ -1,1 +1,3 @@
 > Je vous conseille de suivre la [Procédure d'installation](https://github.com/TonySerum/TEDIT_8.0_FR_Version/wiki/Proc%C3%A9dure-d'installation)
+
+Après avoir réaliser les étapes de la Procédure d'installation, vous devez ouvrir votre jeu et faire une nouvelle sauvegarde pour remplacer l'ancienne type de format de sauvegarde. Autrement vous risquer d'avoir une erreur dans TEDIT comme celle ci dessous !
