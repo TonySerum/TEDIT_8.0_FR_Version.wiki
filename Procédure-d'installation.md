@@ -33,4 +33,8 @@ Enfin, il vous faut trouvez votre profile et sauvegarde que vous voulez modifier
 Sélectionner votre profil de jeux ainsi que votre sauvegarde. Retourner dans votre dossier que je vous ai fait mettre de coter puis glissez-déposer le contenu dans votre sauvegarde.
 ![screenshot_6](https://user-images.githubusercontent.com/45904163/50123996-f90dea00-0262-11e9-8def-c79ad203e168.png)
 
+Une petite astuce pour vous, vous pouvez créer un raccourci  pour eviter de retourner dans le dossier pour lancer TEDIT
+
+![screenshot_7](https://user-images.githubusercontent.com/45904163/50154707-6dc83f00-02ca-11e9-8331-92fad6467001.png)
+
 Voila, vous avez installer TEDIT !
