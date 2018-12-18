@@ -1,1 +1,1 @@
-[Sommaire du Wiki](https://github.com/TonySerum/TEDIT_8.0_FR_Version/wiki) [Étapes suivantes]
+[Sommaire du Wiki](https://github.com/TonySerum/TEDIT_8.0_FR_Version/wiki) [Étapes suivantes]()
