@@ -39,4 +39,4 @@ Une petite astuce pour vous, vous pouvez créer un raccourci  pour eviter de ret
 
 Voila, vous avez installer TEDIT !
 
-                                                       [Page Suivante](https://github.com/TonySerum/TEDIT_FR_Version/wiki/Utilisation-Logiciel)
+                                                       ![Page Suivante](https://github.com/TonySerum/TEDIT_FR_Version/wiki/Utilisation-Logiciel)
